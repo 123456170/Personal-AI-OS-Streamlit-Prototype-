@@ -1,0 +1,11 @@
+streamlit
+pandas
+numpy
+sqlalchemy
+psycopg2-binary
+redis
+sentence-transformers
+faiss-cpu
+scikit-learn
+pydantic
+python-dateutil
